@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-  <title>お絵描きチャット Ver 1.0.0β</title>
+  <title>お絵描きチャット Ver 0.5.1 Oβ</title>
   <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -211,7 +211,7 @@
   <div id="login-box">
     <h1>お絵描きチャット</h1>
     <div class="sub">P2Pでつながる共同お絵描き</div>
-    <div style="text-align:center;margin:-8px 0 16px;font-size:13px;color:#86efac;letter-spacing:0.04em;">Ver 1.0.0β</div>
+    <div style="text-align:center;margin:-8px 0 16px;font-size:13px;color:#86efac;letter-spacing:0.04em;">Ver 0.5.1 Oβ</div>
 
     <label>名前</label>
     <input type="text" id="login-name" placeholder="あなたの名前" maxlength="16" autocomplete="off">
@@ -230,7 +230,7 @@
 
     <div id="login-error"></div>
     <button id="btn-rejoin" class="secondary" style="display:none;width:100%;margin-top:14px;"></button>
-    <div style="text-align:right;margin-top:16px;font-size:11px;opacity:0.45;letter-spacing:0.02em;">© shimesaba67 &amp; Grok</div>
+    <div style="text-align:right;margin-top:16px;font-size:11px;opacity:0.45;letter-spacing:0.02em;">©shimesaba67</div>
   </div>
 </div>
 
@@ -1712,8 +1712,8 @@ function handleRemote(data, fromConn) {
 }
 
 function applySize(w, h, doBroadcast = true) {
-  W = Math.max(300, Math.min(4000, w|0));
-  H = Math.max(300, Math.min(4000, h|0));
+  W = Math.max(300, Math.min(8000, w|0));
+  H = Math.max(300, Math.min(8000, h|0));
   display.width = W; display.height = H;
   layers.forEach(l => {
     const old = l.canvas;
